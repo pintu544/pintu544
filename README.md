@@ -53,6 +53,7 @@ I'm a **Full-Stack Developer (3+ years)** from Mumbai, India. I help startups an
 - **[json5 #407](https://github.com/json5/json5/pull/407)** — preserving native `JSON.parse` behavior in JSON5.parse when a reviver rejects a mutation (Reflect-based fix) ✅ **merged**
 - **[supabase/supabase-js #2789](https://github.com/supabase/supabase-js/pull/2789)** — storage uploads no longer break when optional upload options are undefined ✅ **merged**
 - **[tox-dev/filelock #880](https://github.com/tox-dev/filelock/pull/880)** — importing filelock now raises clearly when a read-write lock module is missing, instead of failing obscurely ✅ **merged**
+- **[davidjesus516/cemurm #427](https://github.com/davidjesus516/cemurm/pull/427)** — static lint checks now also cover Node `.mjs` build scripts ✅ **approved by maintainer, awaiting merge**
 
 *Also in review: PRs to MUI Base UI, Mocha, tsx, NextAuth, Knex, happy-dom, Pino, and better-auth.*
 
