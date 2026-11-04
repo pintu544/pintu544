@@ -48,7 +48,7 @@ I'm a **Full-Stack Developer (3+ years)** from Mumbai, India. I help startups an
 
 ## 🤝 Open source
 
-**20 pull requests merged** under my username so far — 6 of them into open-source projects I contribute to:
+**6 pull requests merged** into open-source projects:
 
 - **[OWASP/cve-lite-cli #1297](https://github.com/OWASP/cve-lite-cli/pull/1297)** — `--json` now records cliVersion, scannedAt and the effective options, with a usage-capture + redaction design the maintainer called the bar for future work ✅ **merged**
 - **[OWASP/cve-lite-cli #1330](https://github.com/OWASP/cve-lite-cli/pull/1330)** — making `--debug` emit one diagnostic bundle that's safe to attach (home-directory redaction) ✅ **merged**
