@@ -1,31 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680px" height="654px" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15px">
-<rect width="680px" height="654px" fill="#0d1117" rx="15"/>
-<rect width="680px" height="42px" fill="#161b22" rx="15"/>
-<rect y="28px" width="680px" height="14px" fill="#161b22"/>
-<circle cx="30" cy="26" r="7" fill="#ff5f57"/>
-<circle cx="52" cy="26" r="7" fill="#febc2e"/>
-<circle cx="74" cy="26" r="7" fill="#28c840"/>
-<text x="340" y="27" fill="#8b949e" font-size="13px" text-anchor="middle">pintu@github: ~/profile</text>
-<line x1="0" y1="42" x2="680" y2="42" stroke="#161b22" stroke-width="1"/>
-<text x="28" y="60"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> whoami</tspan></text>
-<text x="28" y="84"><tspan fill="#c9d1d9">Pintu Kumar</tspan></text>
-<text x="28" y="108"><tspan fill="#8b949e">Freelance Full-Stack Developer</tspan></text>
-<text x="28" y="156"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> cat stack.txt</tspan></text>
-<text x="28" y="180"><tspan fill="#79c0ff">React · TypeScript · Next.js · Tailwind</tspan></text>
-<text x="28" y="204"><tspan fill="#79c0ff">Node.js · Express · Socket.io · REST APIs</tspan></text>
-<text x="28" y="228"><tspan fill="#79c0ff">Python · FastAPI · SQLAlchemy · Pydantic</tspan></text>
-<text x="28" y="252"><tspan fill="#79c0ff">PostgreSQL · MongoDB</tspan></text>
-<text x="28" y="276"><tspan fill="#79c0ff">Docker · AWS · Render · Railway · CI/CD</tspan></text>
-<text x="28" y="300"><tspan fill="#79c0ff">AI — OpenAI · Anthropic · Nebius · Copilot</tspan></text>
-<text x="28" y="348"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> ./hire_me --open-for-work</tspan></text>
-<text x="28" y="372"><tspan fill="#c9d1d9">+ AI agents &amp; chatbots</tspan></text>
-<text x="28" y="396"><tspan fill="#c9d1d9">+ Voice apps &amp; Alexa skills</tspan></text>
-<text x="28" y="420"><tspan fill="#c9d1d9">+ Dashboards &amp; internal tools</tspan></text>
-<text x="28" y="444"><tspan fill="#c9d1d9">+ Full MVPs, idea to launch</tspan></text>
-<text x="28" y="492"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> open contact</tspan></text>
-<text x="28" y="516"><tspan fill="#ffa657">@ </tspan><tspan fill="#c9d1d9">pksharmagh4@gmail.com</tspan></text>
-<text x="28" y="540"><tspan fill="#ffa657">in </tspan><tspan fill="#79c0ff">linkedin.com/in/pintukumar12</tspan></text>
-<text x="28" y="564"><tspan fill="#ffa657">&gt; </tspan><tspan fill="#79c0ff">pintukr.in</tspan></text>
-<text x="28" y="612"><tspan fill="#3fb950">$ </tspan></text>
-<rect x="52" y="599" width="9" height="17" fill="#3fb950"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="424" viewBox="0 0 480 424" role="img" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5">
+  <title>Pintu Kumar — full-stack and AI engineer, available for freelance</title>
+  <style>
+    .cursor{animation:blink 1.1s step-end infinite}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.cursor{animation:none}}
+  </style>
+  <rect width="480" height="424" rx="15" fill="#0d1117"/>
+  <path d="M0,15A15,15 0 0 1 15,0H465A15,15 0 0 1 480,15V44H0Z" fill="#161b22"/>
+  <circle cx="26" cy="24" r="6.5" fill="#ff5f57"/>
+  <circle cx="46" cy="24" r="6.5" fill="#febc2e"/>
+  <circle cx="66" cy="24" r="6.5" fill="#28c840"/>
+  <text x="240" y="28" fill="#8b949e" font-size="12.5" text-anchor="middle">pintu@github: ~/profile</text>
+  <text x="26" y="78"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> whoami</tspan></text>
+  <text x="26" y="104" fill="#c9d1d9" font-weight="600">Pintu Kumar</text>
+  <text x="26" y="129" fill="#8b949e">Full-stack + AI engineer · 3.5 yrs · Mumbai</text>
+  <text x="26" y="167"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> ls ~/work</tspan></text>
+  <text x="26" y="192" fill="#79c0ff">agents · chatbots · voice apps</text>
+  <text x="26" y="217" fill="#79c0ff">dashboards · internal tools · MVPs</text>
+  <text x="26" y="255"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> status</tspan></text>
+  <text x="26" y="280"><tspan fill="#3fb950">● </tspan><tspan fill="#c9d1d9">Available for freelance · replies &lt; 24h · IST</tspan></text>
+  <text x="26" y="318"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> open contact</tspan></text>
+  <text x="26" y="343"><tspan fill="#ffa657">@  </tspan><tspan fill="#79c0ff">pksharmagh4@gmail.com</tspan></text>
+  <text x="26" y="368"><tspan fill="#ffa657">&gt;  </tspan><tspan fill="#79c0ff">pintukr.in</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#79c0ff">linkedin.com/in/pintukumar12</tspan></text>
+  <text x="26" y="404"><tspan fill="#3fb950">$ </tspan></text>
+  <rect class="cursor" x="45" y="391" width="9" height="17" fill="#3fb950"/>
+  <rect x="0.5" y="0.5" width="479" height="423" rx="14.5" fill="none" stroke="#30363d"/>
 </svg>
