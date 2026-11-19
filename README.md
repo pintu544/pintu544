@@ -49,8 +49,9 @@ Fixed-price projects from **$80**; AI agents & chatbots from **$90**. Larger sco
 
 ## 🤝 Open source
 
-**Merged (6)**
+**Merged (7)**
 
+- **[sandbox-quantum/switch #1423](https://github.com/sandbox-quantum/switch/pull/1423)** — enabled the GitLab connector in Switch's connections framework (closes #816)
 - **[OWASP/cve-lite-cli #1297](https://github.com/OWASP/cve-lite-cli/pull/1297)** — `--json` now records cliVersion, scannedAt and the effective options, with a usage-capture + redaction design the maintainer called the bar for future work
 - **[OWASP/cve-lite-cli #1330](https://github.com/OWASP/cve-lite-cli/pull/1330)** — `--debug` emits one diagnostic bundle that's safe to attach (home-directory redaction)
 - **[json5 #407](https://github.com/json5/json5/pull/407)** — preserves native `JSON.parse` behavior when a reviver rejects a mutation (Reflect-based fix)
