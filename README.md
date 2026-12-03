@@ -47,6 +47,17 @@ Fixed-price projects from **$80**; AI agents & chatbots from **$90**. Larger sco
 | **Ledger Sloth** | Local-only CLI that categorizes bank statements, forecasts next month's spend, and flags the charge that doesn't belong — Gemma 3 + TabPFN, fully offline | [Code](https://github.com/pintu544/ledger-sloth) |
 | **LiveDocs** | AI research agent that compares libraries using live documentation (SerpApi) | [Code](https://github.com/pintu544/livedocs-research-agent) |
 
+## 🏆 Hackathons & builder programmes
+
+| Project | Event | Links |
+|---|---|---|
+| **CurseEngine** | Kiroween 2026 — plain-language automation DSL with two proving apps | [Devpost](https://devpost.com/software/curseengine) · [Live demo](https://curseengine-grimmod.azurewebsites.net) · [Code](https://github.com/pintu544/curseengine) |
+| **Triangulate** | Mozilla Otari Hackathon — three models answer independently, then cross-examine the briefing | [DoraHacks](https://dorahacks.io/build/51055) · [Code](https://github.com/pintu544/triangulate) |
+| **BlastRadius** | Graph Hacks — code graph and risky-change impact tracing | [Live demo](https://blastradius-eosin.vercel.app) · [Code](https://github.com/pintu544/blastradius) |
+| **WardWatch Indore** | BUILD 2036 — Hindi voice civic complaints routed to the right department and ward | [Live demo](https://wardwatch-indore.vercel.app) · [Code](https://github.com/pintu544/wardwatch-indore) |
+| **MandiBoli** | Wispr Flow — voice-first mandi prices for small farmers | [Live demo](https://mandiboli.vercel.app) · [Code](https://github.com/pintu544/mandiboli) |
+| **ShelfCheck** | Cyberwave Builders Cohort 3 — simulated shelf-audit arm with human approval *(in progress)* | [Code](https://github.com/pintu544/shelfcheck) |
+
 ## 🤝 Open source
 
 **Merged (7)**
@@ -61,14 +72,17 @@ Fixed-price projects from **$80**; AI agents & chatbots from **$90**. Larger sco
 
 **Open PRs in review**
 
-- **[davidjesus516/cemurm #427](https://github.com/davidjesus516/cemurm/pull/427)** — static lint checks now also cover Node `.mjs` build scripts (approved, awaiting merge)
 - **[tailwindlabs/headlessui #3909](https://github.com/tailwindlabs/headlessui/pull/3909)** — preserve refs on frozen children
 - **[knex/knex #6549](https://github.com/knex/knex/pull/6549)** — reject the transaction outcome when `COMMIT` returns `ROLLBACK`
 - **[mochajs/mocha #6427](https://github.com/mochajs/mocha/pull/6427)** — handle null-prototype objects in `emptyRepresentation`
 - **[better-auth/better-auth #11872](https://github.com/better-auth/better-auth/pull/11872)** — allow opting out of the https issuer rewrite
+- **[open-cli-tools/concurrently #628](https://github.com/open-cli-tools/concurrently/pull/628)** — skip per-command exit logs after a shutdown signal
+- **[capricorn86/happy-dom #2516](https://github.com/capricorn86/happy-dom/pull/2516)** — fix empty `min`, `max`, and `step` attributes treated as 0
+- **[eslint-community/eslint-plugin-n #575](https://github.com/eslint-community/eslint-plugin-n/pull/575)** — add the `prefer-process-cwd` rule
 
 ## ✍️ Writing
 
+- **[I built a tiny programming language for Halloween, then made property tests prove it behaves](https://dev.to/pintu_kumar_7850bd0665818/i-built-a-tiny-programming-language-for-halloween-then-made-property-tests-prove-it-behaves-12a9)** — building CurseEngine for Kiroween 2026.
 - **[Weekend Agent Challenge: oops](https://builder.aws.com/content/3KbMku42tlsjj8i5tRN4fZnlRHp/weekend-agent-challenge-oops)** — my AWS Builder Center article on building a Bedrock-powered CLI that turns cryptic error messages into plain-English fixes.
 - **[Giving my research agent a memory: an S3 evidence archive](https://builder.aws.com/project/3L5M8eD4zCigfWSaXqwlPt7Upj4/giving-my-research-agent-a-memory-an-s3-evidence-archive)** — my AWS Builder Center project on giving the LiveDocs agent an S3 evidence archive, so every cited claim keeps its source.
 
