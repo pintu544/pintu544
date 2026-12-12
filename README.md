@@ -51,6 +51,7 @@ Fixed-price projects from **$80**; AI agents & chatbots from **$90**. Larger sco
 
 | Project | Event | Links |
 |---|---|---|
+| 🏆 **MailMate — Winner** | eGain “Build, Demo, and Take Home a Working AI Support Bot” — won production-version eGain AI Agent for 1 year | [Devpost](https://devpost.com/software/mailmate-qg8pul) · [Demo](https://youtu.be/7_50-EokGNM) |
 | **CurseEngine** | Kiroween 2026 — plain-language automation DSL with two proving apps | [Devpost](https://devpost.com/software/curseengine) · [Live demo](https://curseengine-grimmod.azurewebsites.net) · [Code](https://github.com/pintu544/curseengine) |
 | **Triangulate** | Mozilla Otari Hackathon — three models answer independently, then cross-examine the briefing | [DoraHacks](https://dorahacks.io/build/51055) · [Code](https://github.com/pintu544/triangulate) |
 | **BlastRadius** | Graph Hacks — code graph and risky-change impact tracing | [Live demo](https://blastradius-eosin.vercel.app) · [Code](https://github.com/pintu544/blastradius) |
