@@ -1,8 +1,8 @@
 <!-- Hero: bump the ?v= query on both URLs whenever dark_mode.svg or light_mode.svg changes, so GitHub's camo cache refreshes. -->
 <a href="https://github.com/pintu544/pintu544">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pintu544/pintu544/main/dark_mode.svg?v=8">
-    <img alt="Terminal card: Pintu Kumar, full-stack and AI engineer in Mumbai, available for freelance" src="https://raw.githubusercontent.com/pintu544/pintu544/main/light_mode.svg?v=8">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pintu544/pintu544/main/dark_mode.svg?v=9">
+    <img alt="Terminal card: Pintu Kumar, full-stack and AI engineer in Mumbai, available for freelance" src="https://raw.githubusercontent.com/pintu544/pintu544/main/light_mode.svg?v=9">
   </picture>
 </a>
 
