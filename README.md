@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Available_for_freelance-2ea44f?style=flat" alt="Available for freelance" />
 </p>
 
-I'm **Pintu Kumar**, a full-stack + AI engineer in Mumbai (IST, UTC+5:30) with **3.5 years** of experience. I build web apps and AI features for startups: agents and chatbots, voice apps, real-time dashboards, and full MVPs from idea to deploy. I'm open to freelance projects now, and to full-time roles from **31 January 2027**.
+I'm **Pintu Kumar**, a full-stack + AI engineer in Mumbai (IST, UTC+5:30) with **3.5+ years** of experience. I build web apps and AI features for startups: agents and chatbots, voice apps, real-time dashboards, and full MVPs from idea to deploy. I'm open to freelance projects now, and to full-time roles from **31 January 2027**.
 
 **How I work:** fixed scope before we start · weekly demos · clean handover with docs.
 
@@ -28,7 +28,7 @@ Fixed-price projects from **$80**; AI agents & chatbots from **$90**. Larger sco
 
 ## 💼 Experience
 
-Full Stack Software Developer with 3+ years of experience building scalable web applications with React, TypeScript, Node.js and PostgreSQL. Open to full-time Full Stack, MERN, React and Node.js roles from **31 January 2027**.
+Full Stack Software Developer with 3.5+ years of experience building scalable web applications with React, TypeScript, Node.js and PostgreSQL. Open to full-time Full Stack, MERN, React and Node.js roles from **31 January 2027**.
 
 - **Secure Access Tech Pvt Ltd, Mumbai** (Jun 2025 to present): features for Chetak ERP, including microservices supporting 10K+ daily active users. Implemented OAuth 2.0 and JWT-based authentication, reducing access vulnerabilities by ~40%.
 - **Shypbuddy India Pvt Ltd** (Dec 2024 to Jun 2025): real-time tracking dashboards with WebSockets, and REST APIs serving 50K+ requests/day with 99.9% uptime.
@@ -129,7 +129,7 @@ Also: GitHub Actions, DigitalOcean, WebSockets, the OpenAI API and agentic AI wo
 ## 🤝 Let's connect
 
 <p>
-  <a href="https://www.linkedin.com/in/pintukumar12/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/pintukumar12/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://bitsb.ee/pintu.kumar"><img src="https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" /></a>
   <a href="https://x.com/AnuragKuma47439"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.instagram.com/i_am_pintusharma/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
